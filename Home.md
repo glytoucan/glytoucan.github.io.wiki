@@ -13,8 +13,11 @@ There was some effort made to have a working functionality requirements specific
 As we've moved a lot of the code into github, having a more open-source project method would drastically increase our performance.  Therefore I'd like to propose the following as the general cyclical workflow for all of our system functionality:
 
 1. Define and discuss the specification by writing it up in templated form: [example](http://code.glytoucan.org/system/images/).  [This](https://github.com/glytoucan/glytoucan.github.io) is the specification repository.
+1. Based on above specification, write out any issues into the specification repository.  Please try to assign.
 1. Put source code into github under the appropriate license and organization.
-1. If possible, have it run under a build automation tool (jenkins or github plugin) to execute test cases when a push is made.
+1. If possible, have it run under a build automation tool (jenkins or github plugin) to execute test cases when a push is made.  (optional)
 1. When an issue/bug occurs, create an isssue under the appropriate source code or specification repository.  Please try to assign or @mention anyone that should be involved.
 
 Please contact me @aokinobu if there are any issues with this.
+
+## New Functionality
