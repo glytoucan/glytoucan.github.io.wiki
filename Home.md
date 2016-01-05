@@ -22,7 +22,7 @@ Please contact me @aokinobu if there are any issues with this.
 
 ## Objective
 
-As the final year of this project, it is important to note that focus should be put on properly documenting all functionality about the system.  It should be possible to the site to exist on it's own without interruption and automated maintenance.  There also should be a literal, specific goal in mind when defining an overall objective for the final year.  It would be nice to think of the number of users who have registered and to at least see how the system will be used continuously.
+As the final year of this project, it is important to note that focus should be put on properly documenting all functionality about the system.  It should be possible to the site to exist on it's own without interruption and automated maintenance.  There also should be a literal, specific goal in mind when defining an overall objective for the final year.  More emphasis should be put on distinct data such as number of users who have registered and other data points that can be tracked to see how the system will be used continuously.
 
 ## New Functionality
 
@@ -36,3 +36,12 @@ This, similar to the hashkey data, is data that should be deleted when "unstarre
 
 ### Auditing
 
+Auditing is the tracking of data.  It is recording who changed what, when.  A complete log of data that is deleted, and why will be recorded.  This can be an independent server that can interact with RDF data directly.
+
+### Web Services
+
+As the new [system](http://code.glytoucan.org/system/) is moving back to the 3-tier architecture, all of the functionality interacting with the RDF should be moved to web services, and the [client](https://github.com/glytoucan/client) used to retrieve this data.
+
+### Monosaccharides
+
+The api from thomas should be complete soon.  How this is implemented should be clearly documented.
