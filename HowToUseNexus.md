@@ -2,23 +2,16 @@ If using java, http://maven.apache.org is a very useful tool.
 A local maven repository is available here: http://nexus.glycoinfo.org/nexus.
 Attached a settings file to use this repository.  If you do not have a .m2 folder in your home directory, need to create one:
 
-{{{
-  mkdir ~/.m2
-}}}
+    mkdir ~/.m2
 
 To use this repository copy the attached file into the .m2 folder.
 
-{{{
-  cp settings.xml ~/.m2/
-}}}
+    cp settings.xml ~/.m2/
 
 Then it is possible to configure pom.xml to access the third-party dependencies found in this repository.
 
-
-{{{
-  <dependency>
-    <groupId>org.eurocarbdb</groupId>
+    <dependency>
+      <groupId>org.eurocarbdb</groupId>
       <artifactId>MolecularFramework</artifactId>
-        <version>0.1-b31</version>
-        </dependency>
-}}}
+      <version>0.1-b31</version>
+    </dependency>
