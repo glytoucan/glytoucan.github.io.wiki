@@ -1,6 +1,6 @@
 If using java, http://maven.apache.org is a very useful tool.
 A local maven repository is available here: http://nexus.glycoinfo.org/nexus.
-Attached a settings file to use this repository.  If you do not have a .m2 folder in your home directory, need to create one:
+[This settings file](https://raw.githubusercontent.com/wiki/glytoucan/glytoucan.github.io/settings.xml) can be used to access this repository by default.  If you do not have a .m2 folder in your home directory, need to create one:
 
     mkdir ~/.m2
 
