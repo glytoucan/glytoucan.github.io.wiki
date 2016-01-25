@@ -44,8 +44,8 @@ if in bitbucket, rename `github` to `bitbucket`.
 
 copy config files:
 ```
-cp -R ../glyconvert/code-analysis .
-cp -R ../glyconvert/src/site ./src/
+cp -R ../api/code-analysis .
+cp -R ../api/src/site ./src/
 ```
 
 execute site:
