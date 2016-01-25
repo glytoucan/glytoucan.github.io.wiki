@@ -1,13 +1,19 @@
 This will explain how to generate maven documentation for nexus such as the [glyconvert](http://nexus.glycoinfo.org/content/sites/project/glyconvert/index.html) (for glycoinfo) and [batch](http://nexus.glycoinfo.org/content/sites/project/glytoucan/batch/) (for glytoucan).
 
-add a parent pom:
+checkout the [parent pom](https://github.com/glytoucan/pom-site) and api.glytoucan for configuration files.
 
+```
+git clone https://github.com/glytoucan/pom-site.git
+git clone https://github.com/glytoucan/api.git
+```
+
+add the pom as a parent:
 ```
 <parent>
     <groupId>org.glytoucan</groupId>
     <artifactId>boot-master-pom</artifactId>
     <version>0.23-SNAPSHOT</version>
-    <relativePath>../boot-master-pom/pom.xml</relativePath>
+    <relativePath>../pom-site/pom.xml</relativePath>
 </parent>
 ```
 
@@ -28,10 +34,9 @@ if in bitbucket, rename `github` to `bitbucket`.
 <properties>
     <changelog.fileUri>${changelog.github.fileUri}</changelog.fileUri>
     <changelog.revision.fileUri>${changelog.revision.github.fileUri}</changelog.revision.fileUri>
-    <project.scm.url>https://github.com/glytoucan/api</project.scm.url>
     <cobertura.base.package>org.glytoucan.api</cobertura.base.package>
     <inceptionYear>2015</inceptionYear>
-    <repository.domain>nexus.glycoinfo.org/content/sites/project/</repository.domain>
+    <repository.domain>github.com</repository.domain>
     <repository.user>glytoucan</repository.user>
     <repository.name>api</repository.name>
   </properties>
