@@ -56,3 +56,26 @@ mvn site:site
 open in browser to check: `file://~/workspace/YOURPROJECT/target/site/index.html`
 
 once ok, push.  [jenkins](http://jenkins.glycoinfo.org) needs to be configured to execute the site and deploy it to nexus.  please contact @aokinobu
+
+git status should look like this:
+```
+aoki@whitebox:~/workspace/api$ git status
+On branch master
+Your branch is up-to-date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   pom.xml
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	code-analysis/
+	src/site/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+aoki@whitebox:~/workspace/api$
+
+```
