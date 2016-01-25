@@ -12,7 +12,7 @@ add the pom as a parent:
 <parent>
     <groupId>org.glytoucan</groupId>
     <artifactId>boot-master-pom</artifactId>
-    <version>0.23-SNAPSHOT</version>
+    <version>0.24-SNAPSHOT</version>
     <relativePath>../pom-site/pom.xml</relativePath>
 </parent>
 ```
