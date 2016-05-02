@@ -20,3 +20,5 @@ load a file
     select * from DB.DBA.load_list;
     checkpoint;
     commit WORK;
+
+More [Sample Sparql](http://wiki.glytoucan.org/trac/wiki/SampleSparql)
